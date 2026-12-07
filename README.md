@@ -2,4 +2,4 @@
 
 - `main`: stable branch (no active development for now)
 - `dev`: active development branch
-- `Version_X`: tagged releases after validation
+- `Paper figures branch`: contains figures, relevant numpy files, to create the figures 
